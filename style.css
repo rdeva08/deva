@@ -1,0 +1,163 @@
+@font-face {
+  font-family: "PressStart";
+  src: url(PressStart2P-Regular.ttf);
+}
+@font-face {
+  font-family: "GeistPixel";
+  src: url(GeistPixel-Regular-VariableFont_ELSH.ttf);
+}
+
+body {
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url(Images/ascii-magic-1.png);
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
+  padding-top: 100px;
+}
+
+section {
+  padding: 100px 20px;
+  width: 1600px;
+  height: 720px;
+  margin: auto;
+}
+
+h1 {
+  text-align: center;
+  font-family: "PressStart";
+  color: #a9a9a9;
+}
+
+.intro {
+  justify-content: space-evenly;
+  display: flex;
+  padding-left: 40px;
+  padding-right: 40px;
+  gap: 12px;
+}
+
+
+.home-card{
+  text-align: justify;
+}
+
+.about-me{
+  text-align: justify;
+}
+
+.btn{
+  justify-content: right;
+  display: flex;
+  padding-top: 5px;
+  padding-left: 40px;
+  padding-right: 40px;
+  gap: 12px;
+
+}
+
+.btn a{
+  font-family:"GeistPixel" ;
+  
+  font-size: medium;
+  color: #acacac;
+  
+  padding: 5px;
+  border-radius: 12px;
+}
+
+.sub-body{
+  font-size: large;
+  text-align: center;
+  font-weight: bold;
+}
+
+
+
+
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 24px;
+  background-color: #6056f000;
+  border-bottom: 0.5px solid #061127;
+  gap: 24px;
+  position: fixed;
+  backdrop-filter: blur(8px);
+  width: 95%;
+  top: 0%;
+  z-index: 9999;
+}
+
+.nav-logo {
+  padding-left: 100px;
+  font-family: "PressStart";
+  font-weight: bold;
+  font-size: 1.25rem;
+  text-decoration: none;
+  color: #a9a9a9;
+}
+
+.nav-links,
+.nav-btn-right {
+  display: flex;
+  align-items: center;
+  list-style: none;
+  margin: 10;
+  padding: 0;
+  gap: 20px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #6b778a;
+}
+
+.nav-btn-right a {
+  font-family: "PressStart";
+  display: flex;
+  gap: 16px;
+  text-align: right;
+
+  justify-content: center;
+  background-color: #0300cc70;
+  color: #ffffff;
+  padding: 8px 10px;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: background-color 0.2s;
+}
+
+p {
+  text-align: center;
+  font-family: "GeistPixel";
+  color: rgb(112, 111, 111);
+  font-size: 17px;
+}
+
+p {
+  font-family: "GeistPixel";
+  color: darkgrey;
+  text-align: center;
+}
+
+.text1 {
+  /* Dark text */
+  padding: 24px 500px;
+  border-radius: 10px;
+  max-width: 2600px;
+}
+
+.about {
+  background-color: rgba(255, 255, 255, 0.068); /* 75% opaque white */
+  backdrop-filter: blur(8px);
+  /* Dark text */
+  padding: 24px 70px;
+  border-radius: 10px;
+  max-width: 2600px;
+  max-height: 5000px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+}
