@@ -3,17 +3,17 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Deva</title>
+    <title >R.Deva</title>
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
     <nav class="navbar">
       <div class="nav-links">
         <a href="" class="nav-logo">Deva</a>
-        <a href="#home">home_</a>
-        <a href="#about">about_me</a>
-        <a href="#port">projects_</a>
-        <a href="#others">others_</a>
+        <a href="#home" class="nav-title">home_</a>
+        <a href="#about" class="nav-title">about_me</a>
+        <a href="#port" class="nav-title">projects_</a>
+        
       </div>
 
       <div class="nav-btn-right">
@@ -34,26 +34,47 @@
             width="16"
             height="16"
         /></a>
+
+        <a
+          href="mailto:rdramdeva8@gmail.com"
+          target="_blank"
+          rel="noopener noreferrer"
+          ><img
+            src="Images/email.svg"
+            alt=""
+            width="16"
+            height="16"
+        /></a>
       </div>
     </nav>
-
     <section id="home">
       <div class="text-box">
         <h1 id="hero-typing"></h1>
         <p class="sub-body">
-          Hi, I’m Prabu Deva. An Information Technology student looking to bring
+          An Information Technology student looking to bring
           practical problem-solving to an IT internship.
         </p>
         <div class="intro">
+          <div>
           <h1 class="profile-pic">
-            <img src="Images/pp.jpg" alt="" width="280px" height="280px" />
-          </h1>
+            <img src="Images/profile1.png" alt="" width="320px" height="360px" />
+          </h1></div>
           <div class="about">
             <p class="home-card">
-              Currently pursuing my Bachelor of Information Technology (Hons) at
+              <br>Currently pursuing my Bachelor of Information Technology (Hons) at
               Open University Malaysia. Experienced in frontline tech support,
               device diagnostics, and translating complex tech for everyday
-              users.
+              users.</br>
+
+              <div class="skill-title"> <p><br>Technical Skills</br></p></div>
+              <div class="skill-bullet"><p><br>• Systems & Support: Windows, macOS and Linux; OS installation and configuration, software installation, desktop/laptop setup, troubleshooting, remote desktop support</br>
+              <br>• Hardware: PC hardware repair, upgrades and peripheral configuration; printer setup</br>
+              <br>• Networking & Security: Basic network setup, VPN, firewall and security management, IP camera (CCTV) setup</br>
+              <br>• Storage & Recovery: NAS (TrueNAS), backup and restore, data recovery</br>
+              <br>• Programming & Tools: Python, Dart, HTML, CSS (basic), MS Access; Visual Studio Code</br>
+              <br>• Multimedia: Adobe After Effects, Adobe Premiere Pro, Fl Studio</br>
+              <br></br></p></div>
+
             </p>
           </div>
         </div>
@@ -91,14 +112,58 @@
 
     <section id="port">
       <div class="title"><h1>Projects</h1></div>
+
+      <div class="project-grid">
+
+        <div class="project-card">
+          <img src="Images/GPUCPU.png" width="380" height="250" alt="projectpics" class="project-thumbs-1">
+          <div class="project-desc">
+            <h1>DIY Hybrid AI & Gaming Rig: Desktop GPU + Laptop Motherboard</h1>
+            <p>This project demonstrates a custom-built, budget-friendly powerhouse that bridges the gap between desktop performance and compact efficiency. By pairing an XFX desktop GPU with an repurposed laptop motherboard mounted on a custom wooden test bench, this DIY rig delivers incredible capability without the cost of a traditional setup.
+
+                Engineered for both AI workloads and Gaming, it proves what’s possible with creative hardware integration.</p>
+          </div>
+      
+
+        </div>
+
+        <div class="project-card">
+          <img src="Images/truenas-customized.svg" width="300" height="250" alt="projectpics" class="project-thumbs-2">
+          <div class="project-desc">
+            <h1>DIY Private Cloud NAS with Remote VPN Access (TrueNAS + Tailscale)</h1>
+            <p>This project repurposes a legacy Dell OptiPlex 3010 into a reliable, self-hosted Network Attached Storage (NAS) and private cloud server. Running TrueNAS for enterprise-grade storage management and data protection, the system is paired with Tailscale to create a zero-config, encrypted mesh VPN—allowing secure file access, backups, and media streaming from anywhere outside the local network without exposing ports to the public internet.</p>
+          </div>
+      
+
+        </div>
+
+        <div class="project-card">
+          <img src="Images/S.png" width="300" height="200" alt="projectpics" class="project-thumbs-3">
+          
+          <div class="project-desc">
+            <h1>Custom Hackintosh Build: Running macOS on PC Hardware via OpenCore</h1>
+            <p>This project involves configuring and deploying macOS on non-Apple PC hardware using the OpenCore bootloader. By carefully mapping hardware ACPI tables, injecting custom kexts (kernel extensions), and tailoring SMBIOS device profiles, this build achieves near-native macOS stability, hardware acceleration, and system integration on standard PC components.</p>
+          </div>
+      
+
+        </div>
+
+         
+
+        
+
+      </div>
     </section>
 
-    <section id="others">
-      <div class="title"><h1>Others</h1></div>
-    </section>
+    <div class="credit">
+      <div>HandCrafted by Deva</div>
+      <div>All rights reserved. ©</div>
+    </div>
+
+   
 
     <script>
-      const text = "_hi,I'm Dev.";
+      const text = "_hi,I'm Deva.";
       const el = document.getElementById("hero-typing");
       const speed = 80; // milliseconds per character
 
@@ -127,5 +192,6 @@
   
     </script>
     <script src="https://www.intochat.ai/api/embed.js" data-chatbot-id="cmxc0gifa0001le08avs5yqq8"></script>
+    
   </body>
 </html>
