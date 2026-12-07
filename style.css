@@ -7,6 +7,11 @@
   src: url(GeistPixel-Regular-VariableFont_ELSH.ttf);
 }
 
+* {
+  box-sizing: border-box;
+}
+
+
 body {
   background-image:
     linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
@@ -14,14 +19,69 @@ body {
   background-position: center;
   background-size: cover;
   background-attachment: fixed;
+  margin: 0;
   padding-top: 100px;
 }
 
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+
 section {
-  padding: 100px 20px;
-  width: 1600px;
-  height: 720px;
+  padding: 80px 20px;
+  width: 100%;
+  max-width: 1400px;
+  min-height: 720px;
   margin: auto;
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+.project-card {
+  justify-content: space-between;
+  background-color: #6056f000;
+  border: 1px solid #334155;
+  border-radius: 14px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+  backdrop-filter: blur(8px);
+  padding: 20px 10px;
+}
+
+.project-card:hover {
+  transform: translateY(-4px);
+}
+
+
+.project-thumbs-1,
+.project-thumbs-2,
+.project-thumbs-3,
+.project-thumbs-4 {
+  display: block;
+  margin: 20px auto 10px auto;
+  padding: 0;
+  object-fit: contain;
+}
+
+.project-desc h1 {
+  font-size: medium;
+  text-align: justify;
+  padding: 10px;
+}
+
+.project-desc p {
+  font-size: medium;
+  text-align: justify;
+  padding: 0 10px;
 }
 
 h1 {
@@ -32,96 +92,114 @@ h1 {
 
 .intro {
   justify-content: space-evenly;
+  align-items: center;
   display: flex;
-  padding-left: 40px;
-  padding-right: 40px;
-  gap: 12px;
+  padding: 0 40px;
+  gap: 24px;
 }
 
+.profile-pic {
+  padding-top: 20px;
+  margin: 0;
+}
 
-.home-card{
+.home-card,
+.about-me {
   text-align: justify;
 }
 
-.about-me{
-  text-align: justify;
-}
-
-.btn{
+.btn {
   justify-content: right;
   display: flex;
-  padding-top: 5px;
-  padding-left: 40px;
-  padding-right: 40px;
+  padding: 15px 40px 0 40px;
   gap: 12px;
-
 }
 
-.btn a{
-  font-family:"GeistPixel" ;
-  
+.btn a {
+  font-family: "GeistPixel";
   font-size: medium;
   color: #acacac;
-  
-  padding: 5px;
+  padding: 8px 12px;
   border-radius: 12px;
 }
 
-.sub-body{
+.sub-body {
   font-size: large;
   text-align: center;
   font-weight: bold;
 }
 
+.skill-title p {
+  text-decoration: underline;
+  font-family: "GeistPixel";
+  font-size: 15px;
+  color: #acacac;
+  text-align: left;
+}
 
-
-
+.skill-bullet p {
+  text-align: justify;
+  text-decoration: none;
+  font-family: "GeistPixel";
+  font-size: 15px;
+  color: #acacac;
+}
 
 .navbar {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 12px 24px;
-  background-color: #6056f000;
+  padding: 12px 40px;
+  background-color: rgba(0, 0, 0, 0.4);
   border-bottom: 0.5px solid #061127;
-  gap: 24px;
+  gap: 16px;
   position: fixed;
   backdrop-filter: blur(8px);
-  width: 95%;
-  top: 0%;
+  width: 100%;
+  left: 0;
+  top: 0;
   z-index: 9999;
 }
 
 .nav-logo {
-  padding-left: 100px;
+  padding-left: 40px;
   font-family: "PressStart";
   font-weight: bold;
-  font-size: 1.25rem;
+  font-size: large;
   text-decoration: none;
-  color: #a9a9a9;
+  color: #6b778a;
 }
 
-.nav-links,
-.nav-btn-right {
+.nav-links
+ {
   display: flex;
   align-items: center;
   list-style: none;
-  margin: 10;
+  margin: 0;
   padding: 0;
   gap: 20px;
 }
 
-.nav-links a {
+
+.nav-btn-right {
+  display: flex;
+  align-items: center;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  gap: 10px;
+}
+
+.nav-title {
   text-decoration: none;
   color: #6b778a;
+  font-family: "GeistPixel";
 }
 
 .nav-btn-right a {
   font-family: "PressStart";
   display: flex;
   gap: 16px;
-  text-align: right;
-
   justify-content: center;
   background-color: #0300cc70;
   color: #ffffff;
@@ -132,32 +210,87 @@ h1 {
 }
 
 p {
-  text-align: center;
-  font-family: "GeistPixel";
-  color: rgb(112, 111, 111);
-  font-size: 17px;
-}
-
-p {
   font-family: "GeistPixel";
   color: darkgrey;
   text-align: center;
-}
-
-.text1 {
-  /* Dark text */
-  padding: 24px 500px;
-  border-radius: 10px;
-  max-width: 2600px;
+  font-size: 17px;
 }
 
 .about {
-  background-color: rgba(255, 255, 255, 0.068); /* 75% opaque white */
+  background-color: rgba(255, 255, 255, 0.068);
   backdrop-filter: blur(8px);
-  /* Dark text */
-  padding: 24px 70px;
+  padding: 24px 50px;
   border-radius: 10px;
-  max-width: 2600px;
-  max-height: 5000px;
+  max-width: 100%;
   box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+}
+
+.credit {
+  font-family: "GeistPixel";
+  color: darkgrey;
+  text-align: center;
+  padding: 20px;
+}
+
+
+@media (max-width: 768px) {
+  body {
+    padding-top: 90px;
+    background-attachment: scroll; /
+  }
+
+  .navbar {
+    padding: 10px 16px;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .nav-logo {
+    padding-left: 0;
+    font-size: 1rem;
+  }
+
+  .nav-links {
+    gap: 12px;
+    font-size: 14px;
+    flex-wrap: wrap;
+  }
+
+  section {
+    padding: 50px 14px;
+    min-height: auto;
+  }
+
+  h1 {
+    font-size: 1.25rem;
+    line-height: 1.4;
+  }
+
+  .intro {
+    flex-direction: column;
+    padding: 0;
+  }
+
+  .profile-pic {
+    padding-top: 10px;
+    max-width: 240px;
+  }
+
+  .about {
+    padding: 20px 18px;
+  }
+
+  .btn {
+    justify-content: center;
+    padding: 15px 10px 0 10px;
+  }
+
+  .project-desc h1 {
+    font-size: 0.9rem;
+    text-align: left;
+  }
+
+  .project-desc p {
+    text-align: left;
+  }
 }
